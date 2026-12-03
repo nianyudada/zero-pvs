@@ -1,0 +1,8 @@
+{
+  "name": "曦能聚合 - 光伏聚合商资产管理平台",
+  "description": "面向光伏聚合商的多站点实时监控、运维调度、电费合同收益结算与增值服务资产管理演示平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
